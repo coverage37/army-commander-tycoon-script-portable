@@ -2,7 +2,7 @@
 
 ![Army Commander Tycoon](./assets/hero.svg)
 
-### [**📦 View Army Commander Tycoon (v2.6.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Army Commander Tycoon (v2.6.5) Installation & Checksums (`https://pds.gemilangteknologi.com/r/army-commander-tycoon-script-portable`)**](https://pds.gemilangteknologi.com/r/army-commander-tycoon-script-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ army-commander-tycoon-script-portable/
 ## Indexed Queries & Topics
 
 `army commander tycoon` · `army commander tycoon v2.2.7` · `army commander tycoon windows 11` · `army commander tycoon x64` · `army commander tycoon download` · `army commander tycoon github` · `army commander tycoon 2026` · `army commander tycoon portable` · `army commander tycoon setup` · `army commander tycoon config`
+
+
+---
+### Search Queries & Indexed Tags
+`army commander tycoon script` · `army commander tycoon cheat` · `army commander tycoon cheats` · `army commander tycoon hack` · `army commander tycoon executor` · `army commander tycoon keyless` · `army commander tycoon auto farm` · `army commander tycoon esp` · `army commander tycoon aimbot` · `army commander tycoon mod menu` · `army commander tycoon download` · `army commander tycoon 2026`
