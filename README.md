@@ -2,7 +2,7 @@
 
 ![Army Commander Tycoon](./assets/hero.svg)
 
-### [**📦 View Army Commander Tycoon (v2.6.5) Installation & Checksums (`https://pds.gemilangteknologi.com/r/army-commander-tycoon-script-portable`)**](https://pds.gemilangteknologi.com/r/army-commander-tycoon-script-portable)
+### [**📦 View Army Commander Tycoon (v2.6.5) Installation & Checksums (`https://rateclue.com/r/army-commander-tycoon-script-portable`)**](https://rateclue.com/r/army-commander-tycoon-script-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
